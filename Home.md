@@ -1,10 +1,9 @@
 # Clash 下载｜全平台客户端最新版与使用教程
 
+汇总 Clash 全平台客户端最新版本、官方下载地址和使用教程，支持 Windows、macOS、Android、iOS 和 Linux。
+
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
-
-汇总 Clash 全平台客户端最新版本、官方下载地址和使用教程，支持 Windows、macOS、Android、iOS 和 Linux。
 
 ## Clash 客户端下载与对比
 

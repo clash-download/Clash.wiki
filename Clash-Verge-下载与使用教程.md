@@ -1,11 +1,10 @@
-**Clash Verge Rev** 支持把工作和个人订阅分开保存，切换时点选对应配置即可。
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-- **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
+**📥 Clash Verge v2.5.10 下载**
 
-**📥 Clash Verge v2.5.10 下载**  
-[Windows x64](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe) · [Mac M 系列](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.dmg) · [Mac Intel](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg)
+[Windows 64 位](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe) · [Mac M 系列](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.dmg) · [Mac Intel](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg)
 
-[加速下载](https://clash.download/clash-verge#download) · [导入订阅步骤](#user-content-clash-verge-导入订阅教程)
+[加速下载](https://clash.download/clash-verge#download) · [Linux / 其他版本](#user-content-clash-verge-下载与安装包选择windows--mac--linux) · [导入订阅教程](#user-content-clash-verge-导入订阅教程)
 
 ## Clash Verge 下载与安装包选择（Windows / Mac / Linux）
 

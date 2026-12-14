@@ -1,11 +1,10 @@
-**FlClash** 在电脑和安卓手机上使用相近的界面，同一套操作就能切换配置和节点。
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-- **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
+**📥 FlClash v0.9.5 下载**
 
-**📥 FlClash v0.9.5 下载**  
-[Windows x64](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe) · [安卓 ARM64](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) · [Mac M 系列](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg)
+[Windows 64 位](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe) · [安卓 ARM64](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) · [Mac M 系列](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg)
 
-[加速下载](https://clash.download/flclash#download) · [导入订阅步骤](#user-content-flclash-导入订阅教程)
+[加速下载](https://clash.download/flclash#download) · [Linux / 其他版本](#user-content-flclash-下载windowsmac安卓和-linux-分别选哪个包) · [导入订阅教程](#user-content-flclash-导入订阅教程)
 
 ## FlClash 下载，Windows、Mac、安卓和 Linux 分别选哪个包？
 

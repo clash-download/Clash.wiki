@@ -1,10 +1,10 @@
-**Clash Meta 安卓版** 沿用原版的配置界面，用通用 APK 就能省去选机型的步骤。
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-- **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
+**📥 Clash Meta 安卓版 v2.11.38 下载**
 
-**📥 [通用 APK 下载 · v2.11.38](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk)** · [ARM64 版](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk)
+[通用 APK（推荐）](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk) · [ARM64 版](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk)
 
-[加速下载](https://clash.download/clash-meta-for-android#download) · [导入订阅步骤](#user-content-clash-meta-导入订阅教程)
+[加速下载](https://clash.download/clash-meta-for-android#download) · [其他版本](#user-content-clash-meta-安卓版-apk-下载通用版和-arm64-怎么选) · [导入订阅教程](#user-content-clash-meta-导入订阅教程)
 
 ## Clash Meta 安卓版 APK 下载，通用版和 ARM64 怎么选？
 

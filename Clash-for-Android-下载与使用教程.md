@@ -1,12 +1,10 @@
-**Clash for Android（CFA）** 适合恢复原来的安卓配置，旧版已停更。
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-- **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
+**📥 Clash for Android v2.5.12 下载**
 
-**📥 [CFA 通用 APK · v2.5.12](https://github.com/clash-download/Clash-for-Android/releases/download/v2.5.12/cfa-2.5.12-premium-universal-release.apk)**（旧版备份）
+[安卓通用 APK 下载](https://github.com/clash-download/Clash-for-Android/releases/download/v2.5.12/cfa-2.5.12-premium-universal-release.apk) · [加速下载](https://clash.download/clash-for-android#download) · [导入订阅教程](#user-content-clash-for-android-导入订阅教程)
 
-[加速下载](https://clash.download/clash-for-android#download) · [导入订阅步骤](#user-content-clash-for-android-导入订阅教程)
-
-新设备优先看 [Clash Meta 安卓版](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程)。
+⚠️ CFA 已停更，推荐使用 [Clash Meta 安卓版](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程)。
 
 ## Clash for Android 旧版下载与新版选择
 

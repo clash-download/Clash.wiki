@@ -22,7 +22,7 @@
 
 ### 方法一：一键导入
 
-登录机场用户中心，点击**「导入订阅」→ Android → Clash 图标**，选择 Clash for Android 打开。
+登录机场用户中心，点击<strong>「导入订阅」→ Android → Clash 图标</strong>，选择 Clash for Android 打开。
 
 ### 方法二：手动导入
 
@@ -36,7 +36,7 @@
 
 ### 1. 启动代理服务
 
-返回首页，点击顶部的**「已停止」**。
+返回首页，点击顶部的<strong>「已停止」</strong>。
 
 首次启动时，确认网络连接请求来自 Clash for Android，点击「确定」。
 
@@ -44,7 +44,7 @@
 
 ### 2. 选择节点
 
-首页显示「运行中」后，点击**「代理」→ 展开节点分组 → 测试延迟 → 选择节点**。
+首页显示「运行中」后，点击<strong>「代理」→ 展开节点分组 → 测试延迟 → 选择节点</strong>。
 
 打开浏览器测试连接。
 
@@ -59,7 +59,7 @@
 
 原订阅仍然有效且兼容时，无需重新购买。
 
-📖 [Clash Meta 导入订阅图文教程](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程#user-content-clash-meta-导入订阅教程)
+📖 [Clash Meta 导入订阅图文教程](https://www.github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程#user-content-clash-meta-导入订阅教程:~:text=Clash%20Meta%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
 
 ## Clash for Android 常见问题
 
@@ -75,9 +75,9 @@
 
 ### Clash for Android 无法连接怎么办？
 
-- [导入成功但没有节点](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办)
-- [所有节点超时 Timeout](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办)
-- [安卓手机锁屏后自动断开](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-安卓版锁屏后自动断开怎么办)
+- [导入成功但没有节点](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%90%8E%E6%B2%A1%E6%9C%89%E8%8A%82%E7%82%B9%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [所有节点超时 Timeout](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [安卓手机锁屏后自动断开](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-安卓版锁屏后自动断开怎么办:~:text=Clash%20%E5%AE%89%E5%8D%93%E7%89%88%E9%94%81%E5%B1%8F%E5%90%8E%E8%87%AA%E5%8A%A8%E6%96%AD%E5%BC%80%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
 
 ---
 

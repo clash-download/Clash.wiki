@@ -28,7 +28,7 @@ Windows 中文版下载 `.exe` 安装包，核对文件来源和签名后安装�
 
 ### 方法一：一键导入
 
-登录机场用户中心，点击**「导入订阅」→ Windows → Clash 图标**，允许浏览器打开 Clash for Windows。
+登录机场用户中心，点击<strong>「导入订阅」→ Windows → Clash 图标</strong>，允许浏览器打开 Clash for Windows。
 
 ![Clash for Windows 一键导入订阅教程](https://image.clash.download/clash-for-windows-教程-导入订阅.webp)
 
@@ -36,7 +36,7 @@ Windows 中文版下载 `.exe` 安装包，核对文件来源和签名后安装�
 
 复制机场提供的订阅地址。
 
-打开左侧 **「Profiles / 配置」**，将订阅地址粘贴到顶部输入框，点击**「Download / 下载」**。
+打开左侧 **「Profiles / 配置」**，将订阅地址粘贴到顶部输入框，点击<strong>「Download / 下载」</strong>。
 
 ![Clash for Windows 中文版手动下载订阅配置](https://image.clash.download/clash-for-windows-教程-下载配置.webp)
 
@@ -50,13 +50,13 @@ Windows 中文版下载 `.exe` 安装包，核对文件来源和签名后安装�
 
 ### 1. 选择节点
 
-点击左侧**「Proxies / 代理」→「Rule / 规则」**，展开节点分组，测试延迟并选择节点。
+点击左侧<strong>「Proxies / 代理」→「Rule / 规则」</strong>，展开节点分组，测试延迟并选择节点。
 
 ![Clash for Windows 中文版代理节点选择](https://image.clash.download/clash-for-windows-教程-效果展示.webp)
 
 ### 2. 开启系统代理
 
-进入**「General / 主页」**，开启**「System Proxy / 系统代理」**。
+进入<strong>「General / 主页」</strong>，开启<strong>「System Proxy / 系统代理」</strong>。
 
 ![Clash for Windows 开启系统代理设置教程](https://image.clash.download/clash-for-windows-配置教程-系统代理.webp)
 
@@ -82,7 +82,7 @@ Windows 中文版下载 `.exe` 安装包，核对文件来源和签名后安装�
 
 原订阅仍然有效且兼容时，无需重新购买。
 
-📖 [Clash Verge 导入订阅图文教程](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程#user-content-clash-verge-导入订阅教程)
+📖 [Clash Verge 导入订阅图文教程](https://www.github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程#user-content-clash-verge-导入订阅教程:~:text=Clash%20Verge%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
 
 ## Clash for Windows 常见问题
 
@@ -102,9 +102,9 @@ Windows 中文版下载 `.exe` 安装包，核对文件来源和签名后安装�
 
 ### 其他连接问题
 
-- [导入成功但没有节点](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办)
-- [所有节点超时 Timeout](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办)
-- [节点有延迟但打不开网页](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办)
+- [导入成功但没有节点](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%90%8E%E6%B2%A1%E6%9C%89%E8%8A%82%E7%82%B9%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [所有节点超时 Timeout](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [节点有延迟但打不开网页](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办:~:text=Clash%20%E8%8A%82%E7%82%B9%E6%9C%89%E5%BB%B6%E8%BF%9F%EF%BC%8C%E4%BD%86%E6%97%A0%E6%B3%95%E6%89%93%E5%BC%80%E7%BD%91%E9%A1%B5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
 
 ---
 

@@ -67,7 +67,7 @@ Intel / AMD 电脑选择 Windows 64 位，运行 `.exe` 安装包。
 
 ### 2. 选择节点
 
-点击左侧**「代理」→ 展开节点分组 → 测试延迟 → 选择节点**。
+点击左侧<strong>「代理」→ 展开节点分组 → 测试延迟 → 选择节点</strong>。
 
 打开浏览器访问需要使用的网站。
 
@@ -75,7 +75,7 @@ Intel / AMD 电脑选择 Windows 64 位，运行 `.exe` 安装包。
 
 ## FlClash 安卓版使用教程
 
-1. 点击右下角**启动按钮**。
+1. 点击右下角<strong>启动按钮</strong>。
 2. 首次启动时，确认来自 FlClash 的网络连接请求。
 3. 进入「代理」，测试延迟并选择节点。
 
@@ -108,11 +108,11 @@ Intel / AMD 电脑选择 Windows 64 位，运行 `.exe` 安装包。
 
 ### FlClash 无法连接怎么办？
 
-- [导入订阅失败](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅失败怎么办)
-- [所有节点超时 Timeout](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办)
-- [节点有延迟但打不开网页](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办)
-- [安卓手机锁屏后自动断开](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-安卓版锁屏后自动断开怎么办)
-- [关闭客户端后电脑无法上网](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-关闭后电脑无法上网怎么办)
+- [导入订阅失败](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅失败怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [所有节点超时 Timeout](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [节点有延迟但打不开网页](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办:~:text=Clash%20%E8%8A%82%E7%82%B9%E6%9C%89%E5%BB%B6%E8%BF%9F%EF%BC%8C%E4%BD%86%E6%97%A0%E6%B3%95%E6%89%93%E5%BC%80%E7%BD%91%E9%A1%B5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [安卓手机锁屏后自动断开](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-安卓版锁屏后自动断开怎么办:~:text=Clash%20%E5%AE%89%E5%8D%93%E7%89%88%E9%94%81%E5%B1%8F%E5%90%8E%E8%87%AA%E5%8A%A8%E6%96%AD%E5%BC%80%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [关闭客户端后电脑无法上网](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-关闭后电脑无法上网怎么办:~:text=Clash%20%E5%85%B3%E9%97%AD%E5%90%8E%E7%94%B5%E8%84%91%E6%97%A0%E6%B3%95%E4%B8%8A%E7%BD%91%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
 
 ---
 

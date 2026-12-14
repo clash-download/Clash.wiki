@@ -8,7 +8,7 @@
 
 ## Clash Meta 安卓版 APK 下载，通用版和 ARM64 怎么选？
 
-不确定手机架构，直接下载**通用版（Universal）**。确认手机支持 ARM64，可以下载体积更小的 ARM64 版。
+不确定手机架构，直接下载<strong>通用版（Universal）</strong>。确认手机支持 ARM64，可以下载体积更小的 ARM64 版。
 
 | 其他版本 | 适用设备 | 下载地址 |
 |---|---|---|
@@ -26,7 +26,7 @@
 
 ### 方法一：一键导入（推荐）
 
-登录机场用户中心，点击**「导入订阅」→ Android → Clash 图标**，选择使用 Clash Meta for Android 打开。
+登录机场用户中心，点击<strong>「导入订阅」→ Android → Clash 图标</strong>，选择使用 Clash Meta for Android 打开。
 
 ![Clash Meta for Android 一键导入订阅教程](https://image.clash.download/clash-meta-for-android-教程.webp)
 
@@ -40,7 +40,7 @@
 
 ### 保存并选中配置
 
-点击右上角**保存按钮**，等待配置下载完成，选中刚刚添加的配置。
+点击右上角<strong>保存按钮</strong>，等待配置下载完成，选中刚刚添加的配置。
 
 ![Clash Meta 保存并选中订阅配置](https://image.clash.download/clash-meta-for-android-配置节点.webp)
 
@@ -48,7 +48,7 @@
 
 ### 1. 启动代理服务
 
-返回首页，点击顶部的**「已停止」**。
+返回首页，点击顶部的<strong>「已停止」</strong>。
 
 首次启动时，确认网络连接请求来自 Clash Meta for Android，点击「确定」。
 
@@ -56,7 +56,7 @@
 
 ### 2. 选择节点
 
-首页显示「运行中」后，点击**「代理」→ 展开节点分组 → 测试延迟 → 选择节点**。
+首页显示「运行中」后，点击<strong>「代理」→ 展开节点分组 → 测试延迟 → 选择节点</strong>。
 
 打开浏览器访问需要使用的网站，确认连接正常。
 
@@ -83,10 +83,10 @@
 
 ### Clash Meta 无法连接怎么办？
 
-- [导入订阅失败](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅失败怎么办)
-- [导入成功但没有节点](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办)
-- [所有节点超时 Timeout](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办)
-- [节点有延迟但打不开网页](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办)
+- [导入订阅失败](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅失败怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [导入成功但没有节点](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%90%8E%E6%B2%A1%E6%9C%89%E8%8A%82%E7%82%B9%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [所有节点超时 Timeout](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [节点有延迟但打不开网页](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办:~:text=Clash%20%E8%8A%82%E7%82%B9%E6%9C%89%E5%BB%B6%E8%BF%9F%EF%BC%8C%E4%BD%86%E6%97%A0%E6%B3%95%E6%89%93%E5%BC%80%E7%BD%91%E9%A1%B5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
 
 ---
 

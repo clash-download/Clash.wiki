@@ -1,18 +1,16 @@
-# Clash Meta for Android 下载与使用教程（Clash 安卓版）
+**Clash Meta 安卓版** 沿用原版的配置界面，用通用 APK 就能省去选机型的步骤。
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
+**📥 [通用 APK 下载 · v2.11.38](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk)** · [ARM64 版](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk)
 
-Clash Meta for Android，简称 CMFA，是一款适用于安卓手机和平板电脑的 Clash 客户端。
+[加速下载](https://clash.download/clash-meta-for-android#download) · [导入订阅步骤](#user-content-clash-meta-导入订阅教程)
 
-它延续了 Clash for Android 的操作界面，采用持续维护的 Mihomo 内核，支持订阅管理、节点测速、规则分流等功能。
+## Clash Meta 安卓版 APK 下载，通用版和 ARM64 怎么选？
 
-## Clash Meta for Android 最新版下载
+🔗 [GitHub 官方下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) · [历史版本](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
 
-🔗 [GitHub 官方下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) · [国内加速下载](https://clash.download/clash-meta-for-android#download) · [历史版本](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
-
-当前版本 **v2.11.38**。
+不清楚手机型号选 Universal。确认是 64 位 ARM 手机时，ARM64 单独安装包更小。
 
 | APK 版本 | 适用设备 | 下载地址 |
 |---|---|---|
@@ -23,8 +21,6 @@ Clash Meta for Android，简称 CMFA，是一款适用于安卓手机和平板�
 | x86 | 部分旧版安卓模拟器 | [📥 点击下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-x86-release.apk) |
 
 > 💡 不确定自己的手机应该下载哪个版本，直接选择第一项 Universal 通用版。
-
-已经安装的用户可以直接查看 [Clash Meta 导入订阅教程](#user-content-clash-meta-导入订阅教程)。
 
 ## Clash Meta 安卓版安装教程
 
@@ -43,8 +39,6 @@ Clash Meta 支持一键导入和手动导入订阅，两种方式任选其一。
 **还没有可用订阅，或者需要备用机场？**
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
-
-*悄咪咪云 · 合作推广*
 
 ### 方法一：一键导入订阅
 

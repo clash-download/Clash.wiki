@@ -1,20 +1,17 @@
-# FlClash 下载与使用教程（Windows / Mac / Android / Linux）
+**FlClash** 在电脑和安卓手机上使用相近的界面，同一套操作就能切换配置和节点。
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
+**📥 FlClash v0.9.5 下载**  
+[Windows x64](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-windows-amd64-setup.exe) · [安卓 ARM64](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-arm64.apk) · [Mac M 系列](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-arm64.dmg)
 
-FlClash 是一款基于 Flutter 开发的跨平台 Clash 客户端，支持 Windows、macOS、Android 和 Linux。
+[加速下载](https://clash.download/flclash#download) · [导入订阅步骤](#user-content-flclash-导入订阅教程)
 
-电脑和安卓手机采用相近的操作界面，支持订阅管理、节点测速、规则分流和多配置切换等功能。
+## FlClash 下载，Windows、Mac、安卓和 Linux 分别选哪个包？
 
-![FlClash 安卓版功能界面](https://image.clash.download/flclash-功能介绍.webp)
+🔗 [GitHub 官方下载](https://github.com/concord-net/FlClash/releases/latest) · [历史版本](https://github.com/concord-net/FlClash/releases)
 
-## FlClash 最新版下载
-
-🔗 [GitHub 官方下载](https://github.com/concord-net/FlClash/releases/latest) · [国内加速下载](https://clash.download/flclash#download) · [历史版本](https://github.com/concord-net/FlClash/releases)
-
-当前版本 **v0.9.5**。
+Windows 上的 AMD64 也适用于 Intel 64 位电脑。安卓手机选 APK，苹果电脑选 DMG。
 
 | 操作系统 | 适用设备 | 下载地址 |
 |---|---|---|
@@ -26,8 +23,6 @@ FlClash 是一款基于 Flutter 开发的跨平台 Clash 客户端，支持 Wind
 | Android 32 位 | 部分旧款安卓设备 | [📥 点击下载](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-android-armv7.apk) |
 | Ubuntu / Debian | AMD64 | [📥 点击下载](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb) |
 | Fedora | AMD64 | [📥 点击下载](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm) |
-
-已经安装 FlClash 的用户，可以直接查看 [FlClash 导入订阅教程](#user-content-flclash-导入订阅教程)。
 
 ## FlClash 安装教程
 
@@ -60,8 +55,6 @@ FlClash 电脑版和安卓手机版的订阅导入方式基本相同。
 **还没有可用订阅，或者需要备用机场？**
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
-
-*悄咪咪云 · 合作推广*
 
 ### 第一步：复制订阅地址
 
@@ -116,6 +109,8 @@ FlClash 电脑版和安卓手机版的订阅导入方式基本相同。
 ![FlClash 电脑版节点选择与使用效果](https://image.clash.download/flclash-教程效果.webp)
 
 ## FlClash 安卓版使用教程
+
+![FlClash 安卓版功能界面](https://image.clash.download/flclash-功能介绍.webp)
 
 1. 打开 FlClash 安卓客户端。
 2. 确认已经导入并选中订阅配置。

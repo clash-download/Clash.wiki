@@ -1,18 +1,17 @@
-# Clash Verge 下载与使用教程（Windows / Mac / Linux）
+**Clash Verge Rev** 支持把工作和个人订阅分开保存，切换时点选对应配置即可。
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
+**📥 Clash Verge v2.5.10 下载**  
+[Windows x64](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe) · [Mac M 系列](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_aarch64.dmg) · [Mac Intel](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg)
 
-Clash Verge 是一款支持 Windows、macOS 和 Linux 的跨平台代理客户端，提供图形化界面、订阅管理、节点切换、系统代理和规则配置等功能。
+[加速下载](https://clash.download/clash-verge#download) · [导入订阅步骤](#user-content-clash-verge-导入订阅教程)
 
-目前持续维护的版本为 **Clash Verge Rev**，基于 Mihomo（Clash Meta）内核开发。
+## Clash Verge 下载与安装包选择（Windows / Mac / Linux）
 
-## Clash Verge 最新版下载
+🔗 [GitHub 官方下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) · [历史版本](https://github.com/clash-verge-rev/clash-verge-rev/releases)
 
-🔗 [GitHub 官方下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) · [国内加速下载](https://clash.download/clash-verge#download) · [历史版本](https://github.com/clash-verge-rev/clash-verge-rev/releases)
-
-当前版本 **v2.5.10**，根据自己的操作系统选择对应安装包。
+Windows 电脑先看处理器类型，Mac 点苹果菜单 →「关于本机」查看芯片。
 
 | 操作系统 | 适用设备 | 下载地址 |
 |---|---|---|
@@ -24,8 +23,6 @@ Clash Verge 是一款支持 Windows、macOS 和 Linux 的跨平台代理客户�
 | Fedora | x86_64 | [📥 点击下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge-2.5.10-1.x86_64.rpm) |
 
 > 💡 大多数 Windows 电脑选择第一项，使用 M 系列芯片的 Mac 电脑选择第三项。
-
-已经安装 Clash Verge 的用户，可以直接查看 [Clash Verge 导入订阅教程](#user-content-clash-verge-导入订阅教程)。
 
 ## Clash Verge 安装教程
 
@@ -61,8 +58,6 @@ Clash Verge 支持手动导入订阅和一键导入订阅，两种方式任选�
 **还没有可用订阅，或者需要备用机场？**
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
-
-*悄咪咪云 · 合作推广*
 
 ### 方法一：手动导入订阅
 

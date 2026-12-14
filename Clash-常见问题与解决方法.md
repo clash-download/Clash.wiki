@@ -1,25 +1,17 @@
-# Clash 常见问题与解决方法（订阅导入失败、节点超时、无法连接）
-
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
-
-适用于 Clash Verge、Clash Meta for Android、FlClash、Clash for Windows 和 Clash for Android 等客户端。
-
-## Clash 无法使用怎么办？
-
-根据当前遇到的问题，优先检查对应设置。
+## Clash 无法连接？按症状查看解决方法
 
 | 遇到的问题 | 优先检查 |
 |---|---|
-| 订阅导入失败 | 订阅地址、有效期、配置格式 |
-| 导入后没有节点 | 是否选中订阅配置 |
-| 所有节点 Timeout | 套餐状态、本地网络、系统时间 |
-| 节点正常但打不开网页 | 系统代理、代理规则 |
-| 安卓手机连接后自动断开 | 后台运行权限 |
-| 电脑退出 Clash 后无法上网 | 系统代理残留 |
-| ChatGPT / Gemini 无法使用 | 节点支持情况、服务地区及账号限制 |
-| 旧版 Clash 无法更新配置 | 客户端兼容性 |
+| [订阅导入失败](#user-content-clash-导入订阅失败怎么办) | 订阅地址、有效期、配置格式 |
+| [导入后没有节点](#user-content-clash-导入订阅后没有节点怎么办) | 是否选中订阅配置 |
+| [所有节点 Timeout](#user-content-clash-所有节点超时-timeout-怎么办) | 套餐状态、本地网络、系统时间 |
+| [节点正常但打不开网页](#user-content-clash-节点有延迟但无法打开网页怎么办) | 系统代理、代理规则 |
+| [安卓手机连接后自动断开](#user-content-clash-安卓版锁屏后自动断开怎么办) | 后台运行权限 |
+| [电脑退出 Clash 后无法上网](#user-content-clash-关闭后电脑无法上网怎么办) | 系统代理残留 |
+| [ChatGPT / Gemini 无法使用](#user-content-clash-可以使用-chatgpt-和-gemini-吗) | 节点支持情况、服务地区及账号限制 |
+| 旧版无法更新配置 | [Windows 迁移](https://github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程) · [安卓迁移](https://github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程) |
 
 ## Clash 导入订阅失败怎么办？
 

@@ -1,21 +1,21 @@
-# Clash for Windows 中文版下载与使用教程（CFW）
+**CFW 中文版** 适合按熟悉的菜单恢复旧配置，项目已停更。
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-*悄咪咪云 · 合作推广*
+**📥 [CFW 中文版 EXE · v0.20.39](https://github.com/clash-download/Clash-for-Windows/releases/download/v0.20.39/clash-for-windows.exe)**（社区备份）
 
-Clash for Windows，简称 CFW，是一款经典的 Clash 桌面客户端，支持订阅配置、代理节点切换、规则分流和系统代理等功能。
+[加速下载](https://clash.download/clash-for-windows#downloads) · [导入订阅步骤](#user-content-clash-for-windows-导入订阅教程)
 
-原版 Clash for Windows 已经停止维护。新用户推荐使用仍在持续更新的 [Clash Verge](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程)。
+新设备优先看 [Clash Verge](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程)。
 
-## Clash for Windows 中文版下载
+安装前请核对文件来源和签名。
+
+## Clash for Windows 中文版下载与新版选择
 
 | 客户端 | 版本 | 更新状态 | 下载地址 |
 |---|---|---|---|
 | **Clash Verge** | v2.5.10 | 持续维护 | [📥 下载新版](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
 | Clash for Windows 中文版 | v0.20.39 | 已停止维护 | [📥 历史备份](https://github.com/clash-download/Clash-for-Windows/releases/tag/v0.20.39) |
-
-🔗 [Clash for Windows 国内加速下载](https://clash.download/clash-for-windows#downloads)
 
 ### Clash for Windows 下载哪个文件？
 
@@ -60,11 +60,9 @@ Clash for Windows，简称 CFW，是一款经典的 Clash 桌面客户端，支�
 
 Clash for Windows 支持一键导入和手动下载订阅配置。
 
-**准备使用新版客户端，或者需要备用机场？**
+**在新版客户端上需要备用订阅？**
 
 - **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
-
-*悄咪咪云 · 合作推广，建议搭配 Clash Verge 使用。*
 
 ### 方法一：一键导入订阅
 

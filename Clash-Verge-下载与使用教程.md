@@ -25,7 +25,7 @@ Clash Verge 是一款支持 Windows、macOS 和 Linux 的跨平台代理客户�
 
 > 💡 大多数 Windows 电脑选择第一项，使用 M 系列芯片的 Mac 电脑选择第三项。
 
-已经安装 Clash Verge 的用户，可以直接查看 [Clash Verge 导入订阅教程](#clash-verge-导入订阅教程)。
+已经安装 Clash Verge 的用户，可以直接查看 [Clash Verge 导入订阅教程](#user-content-clash-verge-导入订阅教程)。
 
 ## Clash Verge 安装教程
 

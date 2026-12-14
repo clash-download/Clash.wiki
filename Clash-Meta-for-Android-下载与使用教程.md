@@ -24,7 +24,7 @@ Clash Meta for Android，简称 CMFA，是一款适用于安卓手机和平板�
 
 > 💡 不确定自己的手机应该下载哪个版本，直接选择第一项 Universal 通用版。
 
-已经安装的用户可以直接查看 [Clash Meta 导入订阅教程](#clash-meta-导入订阅教程)。
+已经安装的用户可以直接查看 [Clash Meta 导入订阅教程](#user-content-clash-meta-导入订阅教程)。
 
 ## Clash Meta 安卓版安装教程
 

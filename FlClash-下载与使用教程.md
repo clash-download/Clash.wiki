@@ -27,7 +27,7 @@ FlClash 是一款基于 Flutter 开发的跨平台 Clash 客户端，支持 Wind
 | Ubuntu / Debian | AMD64 | [📥 点击下载](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.deb) |
 | Fedora | AMD64 | [📥 点击下载](https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm) |
 
-已经安装 FlClash 的用户，可以直接查看 [FlClash 导入订阅教程](#flclash-导入订阅教程)。
+已经安装 FlClash 的用户，可以直接查看 [FlClash 导入订阅教程](#user-content-flclash-导入订阅教程)。
 
 ## FlClash 安装教程
 

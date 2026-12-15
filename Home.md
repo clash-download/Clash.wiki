@@ -4,13 +4,16 @@
 
 ## Clash 最新版下载
 
-| 客户端 | 支持系统 | 下载与教程 |
-|---|---|---|
-| **Clash Verge** | Windows / Mac / Linux | [📥 下载](https://clash.download/clash-verge#download) · [使用教程](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程) |
-| **Clash Meta** | Android 安卓 | [📥 下载](https://clash.download/clash-meta-for-android#download) · [使用教程](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程) |
-| **FlClash** | Windows / Mac / Android / Linux | [📥 下载](https://clash.download/flclash#download) · [使用教程](https://github.com/clash-download/Clash/wiki/FlClash-下载与使用教程) |
-| **Clash Mi** | iPhone / iPad | [📥 下载](https://clashmi.com/ios#download) · [使用教程](https://clashmi.com/ios#guide) |
-| **ClashX.Meta** | macOS | [📥 下载](https://clash.download/clashx#download) · [使用教程](https://clash.download/clashx#clashx-meta-配置使用教程) |
+<table>
+<thead><tr><th width="408">客户端与系统</th><th width="24%" align="center">下载</th><th width="24%" align="center">教程</th></tr></thead>
+<tbody>
+<tr><td><strong>Clash Verge</strong><br>Win&thinsp;/&thinsp;Mac&thinsp;/&thinsp;Linux</td><td align="center"><a href="https://clash.download/clash-verge#download"><strong>下载</strong></a></td><td align="center"><a href="https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程">教程</a></td></tr>
+<tr><td><strong>Clash Meta</strong><br>Android 安卓</td><td align="center"><a href="https://clash.download/clash-meta-for-android#download"><strong>下载</strong></a></td><td align="center"><a href="https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程">教程</a></td></tr>
+<tr><td><strong>FlClash</strong><br>电脑 / 安卓</td><td align="center"><a href="https://clash.download/flclash#download"><strong>下载</strong></a></td><td align="center"><a href="https://github.com/clash-download/Clash/wiki/FlClash-下载与使用教程">教程</a></td></tr>
+<tr><td><strong>Clash Mi</strong><br>iPhone / iPad</td><td align="center"><a href="https://clashmi.com/ios#download"><strong>下载</strong></a></td><td align="center"><a href="https://clashmi.com/ios#guide">教程</a></td></tr>
+<tr><td><strong>ClashX.Meta</strong><br>macOS</td><td align="center"><a href="https://clash.download/clashx#download"><strong>下载</strong></a></td><td align="center"><a href="https://clash.download/clashx#clashx-meta-配置使用教程">教程</a></td></tr>
+</tbody>
+</table>
 
 下载页面提供 GitHub 加速和 GitHub 直连两种方式。下载缓慢或中断时，可切换另一条线路。
 
@@ -53,10 +56,13 @@ Ubuntu / Debian 选择 `.deb` 安装包，Fedora 选择 `.rpm` 安装包，也�
 
 以下客户端已停止更新，部分新节点及订阅格式可能无法识别。
 
-| 客户端 | 历史版本 | 下载与教程 |
-|---|---|---|
-| Clash for Windows 中文版 | v0.20.39 | [📥 下载](https://clash.download/clash-for-windows#downloads) · [使用教程](https://github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程) |
-| Clash for Android | v2.5.12 | [📥 下载](https://clash.download/clash-for-android#download) · [使用教程](https://github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程) |
+<table>
+<thead><tr><th width="408">客户端与版本</th><th width="24%" align="center">下载</th><th width="24%" align="center">教程</th></tr></thead>
+<tbody>
+<tr><td><strong>Clash for Windows</strong><br>中文版 v0.20.39</td><td align="center"><a href="https://clash.download/clash-for-windows#downloads"><strong>下载</strong></a></td><td align="center"><a href="https://github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程">教程</a></td></tr>
+<tr><td><strong>Clash for Android</strong><br>v2.5.12</td><td align="center"><a href="https://clash.download/clash-for-android#download"><strong>下载</strong></a></td><td align="center"><a href="https://github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程">教程</a></td></tr>
+</tbody>
+</table>
 
 ### Clash 停更后用什么替代？
 

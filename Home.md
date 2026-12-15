@@ -66,18 +66,18 @@ Ubuntu / Debian 选择 `.deb` 安装包，Fedora 选择 `.rpm` 安装包，也�
 
 ### Clash 停更后用什么替代？
 
-- Windows：[Clash for Windows 迁移到 Clash Verge](https://www.github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程#user-content-clash-for-windows-如何迁移到-clash-verge:~:text=Clash%20for%20Windows%20%E5%A6%82%E4%BD%95%E8%BF%81%E7%A7%BB%E5%88%B0%20Clash%20Verge%EF%BC%9F)
-- Android：[Clash for Android 升级到 Clash Meta](https://www.github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程#user-content-clash-for-android-如何升级到-clash-meta:~:text=Clash%20for%20Android%20%E5%A6%82%E4%BD%95%E5%8D%87%E7%BA%A7%E5%88%B0%20Clash%20Meta%EF%BC%9F)
+- Windows：[Clash for Windows 迁移到 Clash Verge](https://www.github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程#:~:text=Clash%20for%20Windows%20%E5%A6%82%E4%BD%95%E8%BF%81%E7%A7%BB%E5%88%B0%20Clash%20Verge%EF%BC%9F)
+- Android：[Clash for Android 升级到 Clash Meta](https://www.github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程#:~:text=Clash%20for%20Android%20%E5%A6%82%E4%BD%95%E5%8D%87%E7%BA%A7%E5%88%B0%20Clash%20Meta%EF%BC%9F)
 
 原机场订阅仍然有效且格式兼容，可以直接导入新客户端，无需重新购买。
 
 ## Clash 常见问题
 
-- [Clash 下载慢、下载失败怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-下载慢下载失败怎么办:~:text=Clash%20%E4%B8%8B%E8%BD%BD%E6%85%A2%E3%80%81%E4%B8%8B%E8%BD%BD%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-- [Clash 导入订阅失败怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅失败怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-- [Clash 导入成功但没有节点怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-导入订阅后没有节点怎么办:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%90%8E%E6%B2%A1%E6%9C%89%E8%8A%82%E7%82%B9%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-- [Clash 所有节点超时 Timeout 怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-所有节点超时-timeout-怎么办:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-- [Clash 节点正常但无法上网怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-节点有延迟但无法打开网页怎么办:~:text=Clash%20%E8%8A%82%E7%82%B9%E6%9C%89%E5%BB%B6%E8%BF%9F%EF%BC%8C%E4%BD%86%E6%97%A0%E6%B3%95%E6%89%93%E5%BC%80%E7%BD%91%E9%A1%B5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
-- [Clash 如何更换机场订阅？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#user-content-clash-如何更换机场订阅:~:text=Clash%20%E5%A6%82%E4%BD%95%E6%9B%B4%E6%8D%A2%E6%9C%BA%E5%9C%BA%E8%AE%A2%E9%98%85%EF%BC%9F)
+- [Clash 下载慢、下载失败怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E4%B8%8B%E8%BD%BD%E6%85%A2%E3%80%81%E4%B8%8B%E8%BD%BD%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [Clash 导入订阅失败怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%A4%B1%E8%B4%A5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [Clash 导入成功但没有节点怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E5%90%8E%E6%B2%A1%E6%9C%89%E8%8A%82%E7%82%B9%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [Clash 所有节点超时 Timeout 怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E6%89%80%E6%9C%89%E8%8A%82%E7%82%B9%E8%B6%85%E6%97%B6%20Timeout%20%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [Clash 节点正常但无法上网怎么办？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E8%8A%82%E7%82%B9%E6%9C%89%E5%BB%B6%E8%BF%9F%EF%BC%8C%E4%BD%86%E6%97%A0%E6%B3%95%E6%89%93%E5%BC%80%E7%BD%91%E9%A1%B5%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F)
+- [Clash 如何更换机场订阅？](https://www.github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法#:~:text=Clash%20%E5%A6%82%E4%BD%95%E6%9B%B4%E6%8D%A2%E6%9C%BA%E5%9C%BA%E8%AE%A2%E9%98%85%EF%BC%9F)
 
 📖 [查看全部常见问题与解决方法](https://github.com/clash-download/Clash/wiki/Clash-常见问题与解决方法)

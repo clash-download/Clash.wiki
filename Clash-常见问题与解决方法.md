@@ -1,207 +1,208 @@
-- **五年老机场** ✅80+高速节点✅ChatGPT/Gemini✅不限时流量包：[点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
 
-## Clash 无法连接？按症状查看解决方法
+## Clash 常见问题快速查询
 
 | 遇到的问题 | 优先检查 |
 |---|---|
-| [订阅导入失败](#user-content-clash-导入订阅失败怎么办) | 订阅地址、有效期、配置格式 |
-| [导入后没有节点](#user-content-clash-导入订阅后没有节点怎么办) | 是否选中订阅配置 |
-| [所有节点 Timeout](#user-content-clash-所有节点超时-timeout-怎么办) | 套餐状态、本地网络、系统时间 |
-| [节点正常但打不开网页](#user-content-clash-节点有延迟但无法打开网页怎么办) | 系统代理、代理规则 |
-| [安卓手机连接后自动断开](#user-content-clash-安卓版锁屏后自动断开怎么办) | 后台运行权限 |
-| [电脑退出 Clash 后无法上网](#user-content-clash-关闭后电脑无法上网怎么办) | 系统代理残留 |
-| [ChatGPT / Gemini 无法使用](#user-content-clash-可以使用-chatgpt-和-gemini-吗) | 节点支持情况、服务地区及账号限制 |
-| 旧版无法更新配置 | [Windows 迁移](https://github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程) · [安卓迁移](https://github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程) |
+| [下载慢、下载失败](#user-content-clash-下载慢下载失败怎么办) | 切换下载线路 |
+| [订阅导入失败](#user-content-clash-导入订阅失败怎么办) | 订阅地址、配置格式 |
+| [导入成功但没有节点](#user-content-clash-导入订阅后没有节点怎么办) | 是否选中配置 |
+| [所有节点超时 Timeout](#user-content-clash-所有节点超时-timeout-怎么办) | 机场套餐、线路状态 |
+| [节点正常但无法上网](#user-content-clash-节点有延迟但无法打开网页怎么办) | 系统代理、代理模式 |
+| [安卓锁屏后自动断开](#user-content-clash-安卓版锁屏后自动断开怎么办) | 后台运行权限 |
+| [退出 Clash 后无法上网](#user-content-clash-关闭后电脑无法上网怎么办) | 系统代理残留 |
+| [ChatGPT / Gemini 无法使用](#user-content-clash-可以使用-chatgpt-和-gemini-吗) | 节点及服务支持情况 |
+| [更换机场订阅](#user-content-clash-如何更换机场订阅) | 添加并切换新配置 |
+
+## Clash 下载慢、下载失败怎么办？
+
+GitHub 仓库可以正常打开，安装包仍可能出现下载缓慢、连接超时或下载中断。
+
+打开对应客户端的下载页面，切换「GitHub 加速」或「GitHub 直连」重新下载。
+
+| 客户端 | 下载地址 |
+|---|---|
+| Clash Verge | [Windows / Mac / Linux 下载](https://clash.download/clash-verge#download) |
+| Clash Meta for Android | [安卓 APK 下载](https://clash.download/clash-meta-for-android#download) |
+| FlClash | [电脑及安卓下载](https://clash.download/flclash#download) |
+| Clash for Windows 中文版 | [历史版本下载](https://clash.download/clash-for-windows#downloads) |
+| Clash for Android | [历史版本下载](https://clash.download/clash-for-android#download) |
+
+如果两条线路均无法下载，尝试切换 Wi-Fi、手机热点或移动网络。
 
 ## Clash 导入订阅失败怎么办？
 
-### 1. 检查订阅地址是否正确
+### 一键导入没有反应
 
-登录机场用户中心，重新复制订阅地址。
-
-请确认复制的是订阅链接，避免将机场登录地址、用户中心网页地址或其他链接粘贴到客户端。
-
-### 2. 检查机场套餐是否有效
-
-进入机场用户中心，查看以下信息。
-
-- 套餐是否到期。
-- 剩余流量是否充足。
-- 订阅地址是否已经重置。
-- 当前账号是否存在设备数量限制。
-
-### 3. 手动导入订阅配置
-
-如果一键导入功能没有反应，可以通过客户端手动添加订阅。
+登录机场用户中心，复制 Clash 订阅地址，手动导入。
 
 | 客户端 | 手动导入位置 |
 |---|---|
-| [Clash Verge](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程) | 订阅 → 粘贴地址 → 导入 |
-| [Clash Meta for Android](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程) | 配置 → ＋ → 从 URL 导入 |
-| [FlClash](https://github.com/clash-download/Clash/wiki/FlClash-下载与使用教程) | 配置 → 添加配置 → 链接 |
-| [Clash for Windows](https://github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程) | Profiles → Download |
-| [Clash for Android](https://github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程) | 配置 → ＋ → 从 URL 导入 |
+| [Clash Verge](https://www.github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程#user-content-clash-verge-导入订阅教程:~:text=Clash%20Verge%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B) | 订阅 → 粘贴地址 → 导入 |
+| [Clash Meta](https://www.github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程#user-content-clash-meta-导入订阅教程:~:text=Clash%20Meta%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B) | 配置 → ＋ → 从 URL 导入 |
+| [FlClash](https://www.github.com/clash-download/Clash/wiki/FlClash-下载与使用教程#user-content-flclash-导入订阅教程:~:text=FlClash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B) | 配置 → ＋ → URL |
+| [Clash for Windows](https://www.github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程#user-content-clash-for-windows-导入订阅教程:~:text=Clash%20for%20Windows%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B) | Profiles → Download |
+| [Clash for Android](https://www.github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程#user-content-clash-for-android-导入订阅教程:~:text=Clash%20for%20Android%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B) | 配置 → ＋ → 从 URL 导入 |
 
-### 4. 检查客户端兼容性
+### 提示订阅下载失败
 
-如果旧版 Clash for Windows 或 Clash for Android 提示配置格式错误，可以尝试使用以下客户端导入同一份订阅。
+- 重新复制订阅地址，检查是否误填机场登录网址。
+- 检查机场套餐有效期和剩余流量。
+- 重置过订阅地址的用户，需要重新导入最新地址。
+- 切换网络后重试。
 
-- Windows / Mac 用户使用 [Clash Verge](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程)。
-- 安卓用户使用 [Clash Meta for Android](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程)。
-- 多平台用户使用 [FlClash](https://github.com/clash-download/Clash/wiki/FlClash-下载与使用教程)。
+### 提示配置格式错误
+
+确认机场提供的订阅格式与当前客户端兼容。
+
+如果使用的是已停更的 Clash for Windows 或 Clash for Android，可以通过新版客户端导入原订阅测试。
+
+- Windows / Mac：[Clash Verge 下载](https://clash.download/clash-verge#download)
+- Android：[Clash Meta 安卓版下载](https://clash.download/clash-meta-for-android#download)
 
 ## Clash 导入订阅后没有节点怎么办？
 
-成功下载订阅配置后，还需要选中对应配置。
+**检查刚刚导入的订阅配置是否已选中。**
 
-以 Clash Verge 为例：
+以 Clash Verge 为例，打开「订阅」，点击刚添加的配置卡片，再进入「代理」查看节点。
 
-1. 打开「订阅」页面。
-2. 找到刚刚导入的配置卡片。
-3. 点击配置卡片，使其处于选中状态。
-4. 返回「代理」页面查看节点列表。
+[查看 Clash Verge 订阅配置截图](https://image.clash.download/clash-verge-配置教程-导入订阅.webp)
 
-![Clash Verge 导入成功后选择订阅配置](https://image.clash.download/clash-verge-配置教程-导入订阅.webp)
+| 其他客户端 | 切换配置 |
+|---|---|
+| Clash Meta / Clash for Android | 配置 → 点击订阅名称 |
+| FlClash | 配置 → 点击配置卡片 |
+| Clash for Windows | Profiles → 点击配置卡片 |
 
-如果同时添加了多个机场订阅，确认当前选中的是准备使用的配置。
+如果仍然没有节点，手动更新订阅，检查机场套餐是否有效。
 
 ## Clash 所有节点超时 Timeout 怎么办？
 
-### 第一步：检查本地网络
+### 1. 检查机场套餐
 
-暂时关闭代理服务，确认本地网络可以正常访问常用网站。
+登录机场用户中心，查看套餐有效期、剩余流量及线路维护公告。
 
-### 第二步：检查订阅状态
+如果机场已停止服务，可以[更换机场订阅](#user-content-clash-如何更换机场订阅)。
 
-登录机场用户中心，检查套餐剩余流量、有效期及线路维护通知。
+### 2. 更新订阅
 
-### 第三步：更新订阅
-
-进入订阅配置页面，手动更新当前配置，重新测试节点。
-
-### 第四步：同步系统时间
-
-检查电脑或手机的系统时间是否正确，可以开启系统自动时间同步功能。
-
-### 第五步：切换网络测试
-
-分别使用 Wi-Fi、手机热点或移动网络测试相同节点。
-
-| 测试结果 | 可能原因 |
+| 客户端 | 更新方法 |
 |---|---|
-| 只有部分节点超时 | 个别线路异常 |
-| 更换网络后恢复正常 | 原网络连接异常 |
-| 手机正常、电脑异常 | 电脑客户端或系统代理设置 |
-| 所有设备和不同网络均异常 | 订阅状态或服务商线路问题 |
+| Clash Verge | 订阅 → 点击卡片右上角刷新按钮 |
+| Clash Meta | 配置 → 右侧「⋮」→ 更新 |
+| FlClash | 配置 → 右侧菜单 → 更新 |
+| Clash for Windows | Profiles → 点击刷新按钮 |
+
+### 3. 切换网络测试
+
+关闭代理，确认本地网络可以正常上网，再分别使用 Wi-Fi 和手机热点测试相同节点。
+
+| 测试结果 | 解决方法 |
+|---|---|
+| 只有部分节点超时 | 切换其他可用节点 |
+| 换网络后恢复正常 | 检查原网络连接 |
+| 手机正常、电脑全部超时 | 检查电脑系统时间及客户端配置 |
+| 不同设备、不同网络均超时 | 联系机场确认订阅和线路状态 |
 
 ## Clash 节点有延迟，但无法打开网页怎么办？
 
-### Windows / Mac 电脑
+### Clash Verge
 
-首先检查系统代理是否开启。
+1. 打开「首页」，开启<strong>系统代理</strong>。
+2. 点击「代理」，选择「规则」模式。
+3. 展开代理策略组，选择可用节点。
+4. 打开网页，在「连接」中查看实际使用的节点。
 
-以 Clash Verge 为例，打开首页或设置页面，找到「系统代理」并开启。
+[查看 Clash Verge 系统代理设置截图](https://image.clash.download/clash-verge-配置教程-系统代理.webp)
 
-![Clash Verge 系统代理开关设置](https://image.clash.download/clash-verge-配置教程-系统代理.webp)
+### FlClash 电脑版
 
-使用 FlClash 时，需要同时确认客户端运行状态和系统代理开关。
+打开「仪表盘」，开启<strong>系统代理</strong>，并点击右下角的<strong>启动按钮</strong>。
 
-![FlClash 系统代理开关及启动状态](https://image.clash.download/flclash-使用教程.webp)
+[查看 FlClash 系统代理及启动按钮截图](https://image.clash.download/flclash-使用教程.webp)
 
-### Android 安卓手机
+### Clash for Windows
 
-确认客户端首页显示「运行中」，并已完成安卓系统网络连接授权。
+打开「General / 主页」，开启「System Proxy / 系统代理」，再进入「Proxies / 代理」选择节点。
 
-![Clash Meta 安卓版连接授权及运行状态](https://image.clash.download/clash-meta-for-android-使用教程.webp)
+### Android 安卓版
 
-如果手机同时安装了多个代理或 VPN 客户端，请确认当前运行的是准备使用的应用。
+1. 确认客户端首页显示「运行中」。
+2. 首次启动时，允许对应客户端发起网络连接请求。
+3. 检查是否有其他 VPN 应用正在运行。
 
-## Clash 规则模式、全局模式和直连模式有什么区别？
-
-| 模式 | 功能 | 使用场景 |
-|---|---|---|
-| Rule / 规则模式 | 根据配置规则选择连接方式 | 日常使用 |
-| Global / 全局模式 | 由全局策略组处理匹配流量 | 临时测试及特定场景 |
-| Direct / 直连模式 | 使用本地网络直接连接 | 暂时停用代理线路 |
-
-日常使用可以优先选择规则模式，并根据实际需要调整对应的代理策略组。
-
-## Clash 如何选择速度快的节点？
-
-1. 打开客户端的代理页面。
-2. 点击节点测速按钮。
-3. 查看各个节点的延迟数据。
-4. 选择延迟和稳定性表现较好的节点。
-5. 使用实际需要访问的网站进行测试。
-
-延迟数值主要反映响应时间。实际下载速度和视频播放体验还会受到线路带宽、负载和本地网络影响。
-
-## Clash 可以使用 ChatGPT 和 Gemini 吗？
-
-能否正常使用取决于机场线路、实际出口地区、服务支持范围和账号状态。
-
-如果普通网站可以正常访问，但 ChatGPT 或 Gemini 无法使用，可以检查以下项目。
-
-- 当前节点是否支持对应服务。
-- 订阅是否提供独立的 AI 策略组。
-- 对应策略组是否选中了合适的节点。
-- 服务自身是否存在地区或账号限制。
-
-节点测速成功后，仍需实际打开对应服务进行验证。
-
-## Clash 如何更换机场订阅？
-
-1. 登录新机场的用户中心。
-2. 复制新的订阅地址。
-3. 打开客户端的订阅或配置页面。
-4. 添加新的订阅配置。
-5. 点击新配置卡片使其生效。
-6. 重新选择节点并测试连接。
-
-建议先保留原订阅配置，待新配置正常使用后再进行整理。
+[查看 Clash Meta 安卓版连接授权截图](https://image.clash.download/clash-meta-for-android-使用教程.webp)
 
 ## Clash 安卓版锁屏后自动断开怎么办？
 
-打开手机系统设置，找到对应的 Clash 客户端。
+打开手机「设置」→「应用管理」→ 找到正在使用的 Clash 客户端。
 
-检查以下设置。
-
-- 是否允许后台运行。
-- 是否启用了严格的电池使用限制。
-- 是否在锁屏后自动清理后台应用。
-- 是否有其他 VPN 应用同时运行。
-
-不同品牌手机的菜单名称可能存在差异。
+- 允许后台运行。
+- 将电池使用设置为「无限制」或「不限制」。
+- 关闭针对该应用的锁屏自动清理。
+- 支持后台锁定的手机，可在最近任务中锁定应用。
 
 ## Clash 关闭后电脑无法上网怎么办？
 
-### Windows 电脑
+### Windows
 
-1. 重新打开 Clash 客户端。
-2. 手动关闭系统代理。
-3. 正常退出客户端。
-4. 打开 Windows「设置」→「网络和 Internet」→「代理」。
-5. 检查是否仍有指向本机的手动代理设置。
+1. 重新打开 Clash，关闭「系统代理」后正常退出。
+2. 打开「设置」→「网络和 Internet」→「代理」。
+3. 检查「手动设置代理」，关闭由 Clash 遗留的本机代理。
 
-### Mac 电脑
+### Mac
 
-打开「系统设置」→「网络」→ 当前网络连接 →「详细信息」→「代理」。
+打开「系统设置」→「网络」→ 当前网络 →「详细信息」→「代理」。
 
-检查是否存在客户端退出后遗留的代理配置。修改前请保留原有设置，尤其是公司或学校管理的设备。
+取消由 Clash 遗留的 HTTP、HTTPS 或 SOCKS 代理设置，点击「好」保存。
 
-## Clash 最新版在哪里下载？
+⚠️ 公司或学校配置的代理请保留，避免影响原有网络。
 
-| 设备 | 推荐客户端 | 下载与教程 |
-|---|---|---|
-| Windows | Clash Verge | [查看教程](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程) |
-| macOS | Clash Verge | [查看教程](https://github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程) |
-| Android | Clash Meta for Android | [查看教程](https://github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程) |
-| 电脑与安卓 | FlClash | [查看教程](https://github.com/clash-download/Clash/wiki/FlClash-下载与使用教程) |
+## Clash 规则模式、全局模式和直连模式有什么区别？
 
-📖 [返回 Clash 全平台客户端下载与对比](https://github.com/clash-download/Clash/wiki)
+| 模式 | 使用场景 |
+|---|---|
+| Rule / 规则 | 根据配置规则自动分流，日常使用推荐 |
+| Global / 全局 | 统一使用全局策略组，适合临时测试 |
+| Direct / 直连 | 使用本地网络直接连接 |
 
-📖 [更多 Clash 常见问题解答](https://clash.download/#clash-faq)
+## Clash 如何选择速度快的节点？
+
+打开「代理」，展开节点分组，点击测速按钮。
+
+优先选择延迟较低且连接稳定的节点，再打开实际需要使用的网站或视频测试。
+
+**延迟低不代表下载速度快。** 视频卡顿或下载缓慢时，可以切换其他线路对比。
+
+## Clash 可以使用 ChatGPT 和 Gemini 吗？
+
+如果其他网站可以正常访问，只有 ChatGPT 或 Gemini 无法使用，可以检查以下三项。
+
+1. 机场是否提供支持对应服务的节点。
+2. 「代理」中是否有独立的 AI、OpenAI 或 Gemini 策略组，是否选中了可用节点。
+3. 对应服务是否存在地区、账号或服务状态限制。
+
+## Clash 如何更换机场订阅？
+
+- **五年老机场** ✅80+高速节点 ✅ChatGPT/Gemini ✅不限时流量包 [免费试用👆](https://qiaomimi.de/#/register?code=Github)
+
+更换机场无需重新安装 Clash。
+
+1. 登录新机场，复制 Clash 订阅地址。
+2. 在客户端中添加新的订阅配置。
+3. 点击新添加的配置卡片，使订阅生效。
+4. 重新选择节点，打开网页测试。
+
+确认新订阅正常使用后，再删除旧配置。
+
+### 各客户端导入订阅图文教程
+
+- [Clash Verge 导入订阅](https://www.github.com/clash-download/Clash/wiki/Clash-Verge-下载与使用教程#user-content-clash-verge-导入订阅教程:~:text=Clash%20Verge%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
+- [Clash Meta 安卓版导入订阅](https://www.github.com/clash-download/Clash/wiki/Clash-Meta-for-Android-下载与使用教程#user-content-clash-meta-导入订阅教程:~:text=Clash%20Meta%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
+- [FlClash 导入订阅](https://www.github.com/clash-download/Clash/wiki/FlClash-下载与使用教程#user-content-flclash-导入订阅教程:~:text=FlClash%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
+- [Clash for Windows 导入订阅](https://www.github.com/clash-download/Clash/wiki/Clash-for-Windows-中文版下载与使用教程#user-content-clash-for-windows-导入订阅教程:~:text=Clash%20for%20Windows%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
+- [Clash for Android 导入订阅](https://www.github.com/clash-download/Clash/wiki/Clash-for-Android-下载与使用教程#user-content-clash-for-android-导入订阅教程:~:text=Clash%20for%20Android%20%E5%AF%BC%E5%85%A5%E8%AE%A2%E9%98%85%E6%95%99%E7%A8%8B)
 
 ---
 
-⭐ 欢迎 [Star 收藏本项目](https://github.com/clash-download/Clash)，方便随时查看客户端更新和使用教程。
+📥 [Clash 全平台客户端最新版下载与对比](https://github.com/clash-download/Clash/wiki)
